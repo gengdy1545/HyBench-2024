@@ -52,7 +52,7 @@ timestamp timestamp
 );
 
 CREATE TABLE transfer (
-  id int PRIMARY KEY,
+  id bigint PRIMARY KEY,
   sourceID int,
   targetID int,
   amount real,
